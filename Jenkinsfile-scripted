@@ -1,14 +1,13 @@
-#demo fil
-node {
-    stage('Build') {
-        // Run build commands
-        sh 'echo "Building project..."'
-    }
-    stage('Test') {
-        // Run tests
-        sh 'echo "Running tests..."'
-    }
-    stage('Deploy') {
-        sh 'echo "Deploying application..."'
+pipeline{
+    agent any
+    stages{
+        stage("Hello World")
+        {
+            steps
+            {
+            
+                echo "========executing build========"
+            }
+        }
     }
 }
